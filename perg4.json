@@ -1,0 +1,143 @@
+[
+    {
+      "enunciado": "Quem foi a mãe de Samuel?",
+      "referencia": "1 Samuel 1.20",
+      "dificuldade": 1,
+      "alternativas": ["Ana", "Sara", "Miriã", "Ester"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem derrubou Golias com uma funda e uma pedra?",
+      "referencia": "1 Samuel 17.49-50",
+      "dificuldade": 1,
+      "alternativas": ["Saul", "Davi", "Jonas", "Sansão"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Quem foi o rei mais sábio de Israel?",
+      "referencia": "1 Reis 4.29-30",
+      "dificuldade": 1,
+      "alternativas": ["Salomão", "Davi", "Ezequias", "Josias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual profeta confrontou o rei Acabe e os profetas de Baal no monte Carmelo?",
+      "referencia": "1 Reis 18.20-40",
+      "dificuldade": 2,
+      "alternativas": ["Elias", "Eliseu", "Isaías", "Oséias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem foi engolido por um grande peixe?",
+      "referencia": "Jonas 1.17",
+      "dificuldade": 1,
+      "alternativas": ["Jonas", "Noé", "Moisés", "Elias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem sonhou com uma escada que chegava ao céu?",
+      "referencia": "Gênesis 28.12",
+      "dificuldade": 1,
+      "alternativas": ["Abraão", "Jacó", "Isaac", "José"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Qual foi a primeira praga do Egito?",
+      "referencia": "Êxodo 7.20-21",
+      "dificuldade": 2,
+      "alternativas": ["Rãs", "Água em sangue", "Peste no gado", "Trevas"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Quem sucedeu Moisés como líder de Israel?",
+      "referencia": "Deuteronômio 31.7-8",
+      "dificuldade": 1,
+      "alternativas": ["Josué", "Calebe", "Arão", "Eli"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem escreveu a maioria dos Salmos?",
+      "referencia": "Salmos",
+      "dificuldade": 1,
+      "alternativas": ["Moisés", "Salomão", "Davi", "Asafe"],
+      "correta": "C"
+    },
+    {
+      "enunciado": "Qual profeta foi levado ao céu num redemoinho?",
+      "referencia": "2 Reis 2.11",
+      "dificuldade": 2,
+      "alternativas": ["Elias", "Eliseu", "Enoque", "Moisés"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem interpretou a escrita na parede durante o reinado de Belsazar?",
+      "referencia": "Daniel 5.25-28",
+      "dificuldade": 2,
+      "alternativas": ["Daniel", "Ezequiel", "Neemias", "Malaquias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem construiu o templo de Jerusalém?",
+      "referencia": "1 Reis 6.1",
+      "dificuldade": 1,
+      "alternativas": ["Salomão", "Davi", "Zorobabel", "Neemias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual rei foi curado de uma doença após orar e chorar diante de Deus?",
+      "referencia": "2 Reis 20.1-6",
+      "dificuldade": 2,
+      "alternativas": ["Ezequias", "Josias", "Asa", "Manassés"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem libertou Israel derrotando Sísera com a ajuda de uma mulher chamada Jael?",
+      "referencia": "Juízes 4.17-22",
+      "dificuldade": 2,
+      "alternativas": ["Débora", "Rute", "Ester", "Miriã"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem foi o primeiro sumo sacerdote de Israel?",
+      "referencia": "Êxodo 28.1",
+      "dificuldade": 2,
+      "alternativas": ["Arão", "Moisés", "Eli", "Zadoque"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual profeta foi chamado para casar-se com uma mulher adúltera como sinal para Israel?",
+      "referencia": "Oséias 1.2",
+      "dificuldade": 3,
+      "alternativas": ["Oséias", "Jeremias", "Isaías", "Ezequiel"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual era o nome do gigante que tinha seis dedos em cada mão e pé?",
+      "referencia": "2 Samuel 21.20",
+      "dificuldade": 3,
+      "alternativas": ["Golias", "Isbi-Benobe", "Lami", "Gigante de Gate"],
+      "correta": "D"
+    },
+    {
+      "enunciado": "Quem substituiu Eliseu como profeta? ",
+      "referencia": "2 Reis 13.20",
+      "dificuldade": 3,
+      "alternativas": ["Não houve substituto imediato", "Jonas", "Amós", "Isaías"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual foi o castigo de Miriã por falar contra Moisés?",
+      "referencia": "Números 12.10",
+      "dificuldade": 2,
+      "alternativas": ["Ficou cega", "Ficou leprosa", "Foi expulsa", "Foi morta"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Quem pediu um coração entendido para governar Israel?",
+      "referencia": "1 Reis 3.9",
+      "dificuldade": 1,
+      "alternativas": ["Davi", "Salomão", "Saul", "Ezequias"],
+      "correta": "B"
+    }
+  ]
+  

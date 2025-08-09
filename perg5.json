@@ -1,0 +1,143 @@
+[
+    {
+      "enunciado": "Qual foi o primeiro homem criado por Deus?",
+      "referencia": "Gênesis 2.7",
+      "dificuldade": 1,
+      "alternativas": ["Noé", "Abraão", "Adão", "Moisés"],
+      "correta": "C"
+    },
+    {
+      "enunciado": "Quem foi a esposa de Adão?",
+      "referencia": "Gênesis 2.22-23",
+      "dificuldade": 1,
+      "alternativas": ["Sara", "Ester", "Eva", "Rebeca"],
+      "correta": "C"
+    },
+    {
+      "enunciado": "Quem matou Abel?",
+      "referencia": "Gênesis 4.8",
+      "dificuldade": 1,
+      "alternativas": ["Caim", "Sete", "Lameque", "Enoque"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual foi o sinal que Deus deu a Noé para nunca mais destruir a terra com dilúvio?",
+      "referencia": "Gênesis 9.13-17",
+      "dificuldade": 1,
+      "alternativas": ["Estrela", "Arco-íris", "Monte", "Oliveira"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Quem foi chamado por Deus para sair de Ur dos caldeus?",
+      "referencia": "Gênesis 12.1-4",
+      "dificuldade": 1,
+      "alternativas": ["Abraão", "Isaac", "Jacó", "José"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual era o nome da esposa de Abraão?",
+      "referencia": "Gênesis 17.15",
+      "dificuldade": 1,
+      "alternativas": ["Sara", "Rebeca", "Raquel", "Lia"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem ofereceu seu filho Isaque como sacrifício?",
+      "referencia": "Gênesis 22.1-13",
+      "dificuldade": 1,
+      "alternativas": ["Abraão", "Noé", "Jacó", "Moisés"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual era o nome do irmão gêmeo de Jacó?",
+      "referencia": "Gênesis 25.24-26",
+      "dificuldade": 1,
+      "alternativas": ["José", "Esaú", "Benjamim", "Levi"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Qual foi o sonho que José interpretou como sete anos de fartura e sete anos de fome?",
+      "referencia": "Gênesis 41.1-32",
+      "dificuldade": 2,
+      "alternativas": ["Espigas e vacas", "Árvore frutífera", "Estrelas", "Rio e peixes"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem guiou os israelitas até a Terra Prometida depois da morte de Moisés?",
+      "referencia": "Josué 1.1-2",
+      "dificuldade": 1,
+      "alternativas": ["Calebe", "Josué", "Samuel", "Gideão"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Quem derrubou as muralhas de Jericó com o som de trombetas?",
+      "referencia": "Josué 6.20",
+      "dificuldade": 1,
+      "alternativas": ["Josué", "Moisés", "Elias", "Sansão"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual juiz derrotou os midianitas com apenas 300 homens?",
+      "referencia": "Juízes 7.7",
+      "dificuldade": 2,
+      "alternativas": ["Sansão", "Débora", "Gideão", "Jefté"],
+      "correta": "C"
+    },
+    {
+      "enunciado": "Quem matou mil homens com uma queixada de jumento?",
+      "referencia": "Juízes 15.15",
+      "dificuldade": 1,
+      "alternativas": ["Davi", "Sansão", "Saul", "Abner"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Quem ungiu Davi como rei de Israel?",
+      "referencia": "1 Samuel 16.13",
+      "dificuldade": 1,
+      "alternativas": ["Samuel", "Natã", "Eli", "Zadoque"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem pediu uma porção dobrada do espírito de Elias?",
+      "referencia": "2 Reis 2.9",
+      "dificuldade": 2,
+      "alternativas": ["Eliseu", "Isaías", "Jeremias", "Oséias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem foi lançado na fornalha ardente mas saiu ileso?",
+      "referencia": "Daniel 3.23-27",
+      "dificuldade": 1,
+      "alternativas": ["Sadraque, Mesaque e Abede-Nego", "Daniel", "Neemias", "Ester"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem reconstruiu os muros de Jerusalém após o exílio?",
+      "referencia": "Neemias 2.17",
+      "dificuldade": 2,
+      "alternativas": ["Esdras", "Neemias", "Zorobabel", "Josué"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Quem teve uma visão de ossos secos voltando à vida?",
+      "referencia": "Ezequiel 37.1-10",
+      "dificuldade": 2,
+      "alternativas": ["Isaías", "Ezequiel", "Jeremias", "Daniel"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Qual profeta foi chamado ainda no ventre materno?",
+      "referencia": "Jeremias 1.5",
+      "dificuldade": 2,
+      "alternativas": ["Ezequiel", "Isaías", "Jeremias", "Oséias"],
+      "correta": "C"
+    },
+    {
+      "enunciado": "Quem era o pai de João Batista?",
+      "referencia": "Lucas 1.5-13",
+      "dificuldade": 2,
+      "alternativas": ["Zacarias", "Simão", "José", "Tiago"],
+      "correta": "A"
+    }
+  ]
+  

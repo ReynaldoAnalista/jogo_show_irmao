@@ -1,0 +1,73 @@
+[
+    {
+      "enunciado": "Quem foi chamado de 'amigo de Deus'?",
+      "referencia": "Tiago 2.23 / Gênesis 15.6",
+      "dificuldade": 1,
+      "alternativas": ["Moisés", "Abraão", "Davi", "Jacó"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Qual rei pediu uma harpa para acalmar-se?",
+      "referencia": "1 Samuel 16.23",
+      "dificuldade": 1,
+      "alternativas": ["Saul", "Davi", "Salomão", "Ezequias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem foi salvo na arca durante o dilúvio?",
+      "referencia": "Gênesis 7.7",
+      "dificuldade": 1,
+      "alternativas": ["Noé e sua família", "Abraão e Sara", "Moisés e Arão", "Elias e Eliseu"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual profeta foi alimentado por corvos?",
+      "referencia": "1 Reis 17.6",
+      "dificuldade": 1,
+      "alternativas": ["Elias", "Eliseu", "Jeremias", "Oséias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem viu uma sarça ardente que não se consumia?",
+      "referencia": "Êxodo 3.2",
+      "dificuldade": 1,
+      "alternativas": ["Moisés", "Abraão", "Elias", "Isaías"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem sonhou com uma escada que ligava a terra ao céu?",
+      "referencia": "Gênesis 28.12",
+      "dificuldade": 1,
+      "alternativas": ["Jacó", "José", "Daniel", "Ezequiel"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem foi o homem mais forte mencionado na Bíblia?",
+      "referencia": "Juízes 16.6",
+      "dificuldade": 1,
+      "alternativas": ["Sansão", "Davi", "Esaú", "Golias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem sucedeu Moisés na liderança de Israel?",
+      "referencia": "Josué 1.1-2",
+      "dificuldade": 1,
+      "alternativas": ["Josué", "Calebe", "Samuel", "Saul"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem foi lançado na fornalha ardente e não morreu?",
+      "referencia": "Daniel 3.23-27",
+      "dificuldade": 1,
+      "alternativas": ["Sadraque, Mesaque e Abede-Nego", "Daniel, Ezequiel e Jeremias", "Pedro, Tiago e João", "José, Simeão e Levi"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem foi o profeta que ungiu Davi como rei?",
+      "referencia": "1 Samuel 16.13",
+      "dificuldade": 1,
+      "alternativas": ["Samuel", "Natã", "Elias", "Eliseu"],
+      "correta": "A"
+    }
+  ]
+  

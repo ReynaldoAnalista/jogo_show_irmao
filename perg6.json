@@ -1,0 +1,73 @@
+[
+    {
+      "enunciado": "Quem foi vendido como escravo por seus próprios irmãos?",
+      "referencia": "Gênesis 37.28",
+      "dificuldade": 1,
+      "alternativas": ["José", "Benjamin", "Levi", "Judá"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual era o nome do irmão mais novo de Moisés?",
+      "referencia": "Êxodo 4.14",
+      "dificuldade": 1,
+      "alternativas": ["Josué", "Calebe", "Arão", "Hur"],
+      "correta": "C"
+    },
+    {
+      "enunciado": "Quem recebeu as tábuas da Lei no Monte Sinai?",
+      "referencia": "Êxodo 31.18",
+      "dificuldade": 1,
+      "alternativas": ["Moisés", "Josué", "Arão", "Elias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem foi lançado na cova dos leões?",
+      "referencia": "Daniel 6.16",
+      "dificuldade": 1,
+      "alternativas": ["Daniel", "Ezequiel", "Nabucodonosor", "Jeremias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem derrotou um leão e um urso para proteger suas ovelhas?",
+      "referencia": "1 Samuel 17.34-36",
+      "dificuldade": 2,
+      "alternativas": ["Sansão", "Davi", "Saul", "Gideão"],
+      "correta": "B"
+    },
+    {
+      "enunciado": "Quem foi transformado em estátua de sal?",
+      "referencia": "Gênesis 19.26",
+      "dificuldade": 1,
+      "alternativas": ["Esposa de Ló", "Sara", "Raquel", "Mical"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Qual profeta viu ossos secos ganharem vida?",
+      "referencia": "Ezequiel 37.1-10",
+      "dificuldade": 2,
+      "alternativas": ["Ezequiel", "Isaías", "Jeremias", "Daniel"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem tocou a orla do manto de Elias e recebeu seu espírito?",
+      "referencia": "2 Reis 2.13-15",
+      "dificuldade": 2,
+      "alternativas": ["Eliseu", "Samuel", "Ezequiel", "Obadias"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem matou um egípcio e escondeu-o na areia?",
+      "referencia": "Êxodo 2.12",
+      "dificuldade": 2,
+      "alternativas": ["Moisés", "Arão", "Davi", "Josué"],
+      "correta": "A"
+    },
+    {
+      "enunciado": "Quem desafiou os profetas de Baal a clamar por fogo do céu?",
+      "referencia": "1 Reis 18.24",
+      "dificuldade": 2,
+      "alternativas": ["Elias", "Eliseu", "Jeremias", "Oséias"],
+      "correta": "A"
+    }
+  ]
+  
